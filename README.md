@@ -1,3 +1,6 @@
+> [!NOTE]
+> This program is archived. See [ShadowONE](https://github.com/ShadowTheHedgehogHacking/ShadowONE) for a direct replacement, or [ShadowToolkit](https://github.com/ShadowTheHedgehogHacking/ShadowToolkit) instead.
+
 Simple program to batch replace a filetype with a single file inside a .one archive
 
 ## Dependencies:
